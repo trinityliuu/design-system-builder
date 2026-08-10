@@ -1,0 +1,14 @@
+{
+  "name": "design-system-builder-skill",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Validation commands for the Design System Builder agent skill",
+  "type": "module",
+  "scripts": {
+    "test": "node tests/validate-repository.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT"
+}

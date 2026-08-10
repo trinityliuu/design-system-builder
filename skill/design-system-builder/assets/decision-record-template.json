@@ -1,0 +1,26 @@
+{
+  "project": "",
+  "status": "brief",
+  "approvedBrief": null,
+  "approvedDirection": null,
+  "colorHierarchy": {
+    "foundation": null,
+    "primaryAction": null,
+    "strongAccent": null,
+    "wash": null,
+    "avoided": []
+  },
+  "colorCalibration": {
+    "lockedValues": [],
+    "candidateAnchors": [],
+    "selectedAnchor": null,
+    "relationshipStrategy": null
+  },
+  "scopeProfile": "lean-v0",
+  "outputPath": null,
+  "themes": ["light"],
+  "approvedComponents": [],
+  "pendingApproval": "brief",
+  "openQuestions": [],
+  "decisions": []
+}

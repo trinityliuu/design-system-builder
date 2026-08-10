@@ -1,0 +1,60 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "color": {
+    "$type": "color",
+    "primitive": {
+      "brand": {
+        "500": { "$value": "#2563EB" }
+      },
+      "neutral": {
+        "0": { "$value": "#FFFFFF" },
+        "50": { "$value": "#F5F5F5" },
+        "900": { "$value": "#171717" }
+      }
+    },
+    "semantic": {
+      "background": {
+        "canvas": { "$value": "{color.primitive.neutral.50}" },
+        "surface": { "$value": "{color.primitive.neutral.0}" }
+      },
+      "text": {
+        "primary": { "$value": "{color.primitive.neutral.900}" },
+        "on-action": { "$value": "{color.primitive.neutral.0}" }
+      },
+      "action": {
+        "primary": { "$value": "{color.primitive.brand.500}" }
+      }
+    }
+  },
+  "spacing": {
+    "$type": "dimension",
+    "primitive": {
+      "0": { "$value": { "value": 0, "unit": "px" } },
+      "1": { "$value": { "value": 4, "unit": "px" } },
+      "2": { "$value": { "value": 8, "unit": "px" } },
+      "3": { "$value": { "value": 12, "unit": "px" } },
+      "4": { "$value": { "value": 16, "unit": "px" } }
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "control": { "$value": { "value": 8, "unit": "px" } },
+    "card": { "$value": { "value": 12, "unit": "px" } }
+  },
+  "$extensions": {
+    "contrastPairs": [
+      {
+        "name": "Primary text on canvas",
+        "foreground": "color.semantic.text.primary",
+        "background": "color.semantic.background.canvas",
+        "minimum": 4.5
+      },
+      {
+        "name": "Text on primary action",
+        "foreground": "color.semantic.text.on-action",
+        "background": "color.semantic.action.primary",
+        "minimum": 4.5
+      }
+    ]
+  }
+}

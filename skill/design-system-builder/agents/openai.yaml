@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design System Builder"
+  short_description: "Build a coherent design system from preferences"
+  default_prompt: "Use $design-system-builder to guide me from a visual brief to reusable tokens and starter components."
